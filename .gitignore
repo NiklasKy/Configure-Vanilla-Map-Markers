@@ -1,0 +1,12 @@
+.hemttout/
+.hemttprivatekey
+releases/
+
+*.pbo
+*.bisign
+*.biprivatekey
+*.zip
+
+.idea/
+.vscode/
+Thumbs.db

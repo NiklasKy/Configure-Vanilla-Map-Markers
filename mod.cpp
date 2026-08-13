@@ -1,0 +1,10 @@
+name = "Configure Vanilla Map Markers";
+tooltip = "Individual vanilla map indicator settings for every player";
+overview = "Adds local CBA settings for vanilla friendly, enemy, mine, and tactical-ping map indicators.";
+author = "[GRP9] Niklas Ky";
+picture = "cvm_logo_ca.paa";
+logo = "cvm_logo_ca.paa";
+logoOver = "cvm_logo_ca.paa";
+overviewPicture = "cvm_logo_ca.paa";
+hidePicture = 0;
+hideName = 0;
