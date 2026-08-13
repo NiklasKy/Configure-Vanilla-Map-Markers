@@ -26,6 +26,10 @@ Each player can independently show or hide:
 All `Show` options default to `true`, preserving vanilla Arma behavior until a
 player changes their local settings.
 
+CVM reapplies the saved values whenever the main map opens. This prevents Arma
+from restoring vanilla indicators when a map display is recreated, for example
+after returning from Eden Editor to a mission.
+
 ## Scope and compatibility
 
 CVM uses Arma's `disableMapIndicators` command. Its options therefore affect the

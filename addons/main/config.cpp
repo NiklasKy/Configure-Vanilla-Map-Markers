@@ -7,8 +7,8 @@ class CfgPatches {
         units[] = {};
         weapons[] = {};
         version = 1.0;
-        versionStr = "1.0.0";
-        versionAr[] = {1, 0, 0};
+        versionStr = "1.0.1";
+        versionAr[] = {1, 0, 1};
     };
 };
 
@@ -20,6 +20,7 @@ class CfgFunctions {
             file = "\z\cvm\addons\main\functions";
 
             class applyMapIndicatorSettings {};
+            class initClient {};
         };
     };
 };
@@ -32,6 +33,6 @@ class Extended_PreInit_EventHandlers {
 
 class Extended_PostInit_EventHandlers {
     class cvm_main {
-        clientInit = "call cvm_fnc_applyMapIndicatorSettings";
+        clientInit = "call cvm_fnc_initClient";
     };
 };
