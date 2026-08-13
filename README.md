@@ -40,16 +40,14 @@ CVM's scope.
 ```text
 addons/main/       Arma config, SQF source, and in-game assets
 .hemtt/            HEMTT project configuration
-docs/              Workshop and branding preparation
 mod.cpp            Arma Launcher metadata
 meta.cpp           Steam Workshop metadata
 ```
 
 ## Development status
 
-Before the first release, review the placeholders in
-[`docs/WORKSHOP.md`](docs/WORKSHOP.md), add branding assets, test every setting
-in Arma 3, and create a dedicated signing key.
+Before the first release, finalize the Workshop metadata and branding assets,
+test every setting in Arma 3, and create a dedicated signing key.
 
 Packaged test builds and releases use `@CVM` as their mod-folder name.
 
