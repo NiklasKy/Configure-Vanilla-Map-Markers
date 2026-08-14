@@ -3,7 +3,7 @@
 CVM gives every player local control over Arma 3's vanilla map indicators.
 It is a standalone mod and does not depend on cTab or any other map mod.
 
-> Version 1.0.0 is currently being prepared and tested for its first public
+> Version 1.0.1 is currently being prepared and tested for its first public
 > release.
 
 ## Requirements
