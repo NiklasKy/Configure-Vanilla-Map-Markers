@@ -55,6 +55,10 @@ test every setting in Arma 3, and create a dedicated signing key.
 
 Packaged test builds and releases use `@CVM` as their mod-folder name.
 
+For servers with signature verification enabled, copy
+`keys/cvm_1_0_0.bikey` into the server's `keys` directory. The private signing
+key is never distributed with the mod.
+
 ## License
 
 This project is licensed under GPL-2.0-only. See [`LICENSE`](LICENSE).
