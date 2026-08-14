@@ -6,3 +6,5 @@ disableMapIndicators [
     !(missionNamespace getVariable ["cvm_showVanillaMines", true]),
     !(missionNamespace getVariable ["cvm_showVanillaPing", true])
 ];
+
+call cvm_fnc_updateOwnPositionMarker;

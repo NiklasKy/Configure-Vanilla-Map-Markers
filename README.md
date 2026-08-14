@@ -3,7 +3,7 @@
 CVM gives every player local control over Arma 3's vanilla map indicators.
 It is a standalone mod and does not depend on cTab or any other map mod.
 
-> Version 1.0.1 is currently being prepared and tested for its first public
+> Version 1.1.0 is currently being prepared and tested for its first public
 > release.
 
 ## Requirements
@@ -19,12 +19,17 @@ Open `Options > Addon Options > CLIENT`, select
 Each player can independently show or hide:
 
 - Friendly-unit indicators
+- Own position while friendly-unit indicators are hidden
 - Detected-enemy indicators
 - Detected-mine indicators
 - Tactical-ping indicators
 
 All `Show` options default to `true`, preserving vanilla Arma behavior until a
 player changes their local settings.
+
+The optional own-position marker follows the player's position and facing. It
+is only used while vanilla friendly indicators are hidden and does not override
+server difficulty restrictions.
 
 CVM reapplies the saved values whenever the main map opens. This prevents Arma
 from restoring vanilla indicators when a map display is recreated, for example

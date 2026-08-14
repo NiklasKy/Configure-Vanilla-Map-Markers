@@ -17,6 +17,19 @@ private _applySettings = {
 ] call CBA_fnc_addSetting;
 
 [
+    "cvm_showOwnPosition",
+    "CHECKBOX",
+    [
+        "Show own position",
+        "Shows a local marker for your own position while vanilla friendly indicators are hidden. Server difficulty restrictions remain respected."
+    ],
+    _category,
+    true,
+    false,
+    _applySettings
+] call CBA_fnc_addSetting;
+
+[
     "cvm_showVanillaEnemy",
     "CHECKBOX",
     [

@@ -6,9 +6,9 @@ class CfgPatches {
         requiredAddons[] = {"cba_settings"};
         units[] = {};
         weapons[] = {};
-        version = 1.0;
-        versionStr = "1.0.1";
-        versionAr[] = {1, 0, 1};
+        version = 1.1;
+        versionStr = "1.1.0";
+        versionAr[] = {1, 1, 0};
     };
 };
 
@@ -21,6 +21,7 @@ class CfgFunctions {
 
             class applyMapIndicatorSettings {};
             class initClient {};
+            class updateOwnPositionMarker {};
         };
     };
 };

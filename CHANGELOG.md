@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## 1.1.0 - 2026-08-14
+
+- Add an optional local own-position marker while vanilla friendly indicators are hidden.
+- Keep the own-position marker disabled when server difficulty settings disallow friendly map content.
+
 ## 1.0.1 - 2026-08-13
 
 - Reapply the selected indicator settings when the main map opens.
