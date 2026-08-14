@@ -1,6 +1,7 @@
 .hemttout/
 .hemttprivatekey
 docs/
+data/
 releases/
 
 *.pbo
