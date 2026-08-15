@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## 1.2.0 - 2026-08-15
+
+- Add Arma 3's vanilla red player-selection ring to the optional own-position marker.
+- Reuse the built-in `Select` marker type without adding a custom visual asset.
+
 ## 1.1.0 - 2026-08-14
 
 - Add an optional local own-position marker while vanilla friendly indicators are hidden.
